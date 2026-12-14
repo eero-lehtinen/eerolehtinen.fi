@@ -42,9 +42,9 @@
 		Cloudflare R2 with Litestream.
 	</p>
 	<p>
-		The app is at
-		<a href="https://lift.eerolehtinen.fi/">lift.eerolehtinen.fi</a>
-		and the source is on
+		Try it out at
+		<a href="https://lift.eerolehtinen.fi/">lift.eerolehtinen.fi</a>. The source
+		is on
 		<a href="https://github.com/eero-lehtinen/workout-logger">GitHub</a>.
 	</p>
 </ProjectPage>
