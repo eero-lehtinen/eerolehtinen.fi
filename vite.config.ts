@@ -10,7 +10,10 @@ export default defineConfig(({ command, isPreview }) => ({
 	plugins: [
 		tailwindcss(),
 		sveltekit({
-			compilerOptions: { runes: true },
+			compilerOptions: {
+				runes: ({ filename }) =>
+					filename.split(/[/\\]/).includes("node_modules") ? undefined : true,
+			},
 			adapter: adapter({ fallback: "404.html" }),
 			paths: {
 				base: command === "serve" && !isPreview ? "" : basePath,
