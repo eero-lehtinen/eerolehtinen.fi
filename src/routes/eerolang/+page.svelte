@@ -9,17 +9,17 @@
     return fibonacci(x - 1) + fibonacci(x - 2)
 }
 
+print("Fibonacci of 6 is", fibonacci(6))
+
 squares := list()
 for i in range(10) {
     push(squares, i * i)
 }
 
 for i, val in squares {
-    print("Index:", i, "Value:", val)
-}
-
-res := fibonacci(6) > 5 and "big" or "small"
-print("Fibonacci of 6 is", res)`
+    size := val > 20 and "big" or "small"
+    print("Index:", i, "Value:", val, "is", size)
+}`
 </script>
 
 <ProjectPage project={projects.eerolang}>
