@@ -1,9 +1,15 @@
 <script lang="ts">
+	import screenshot from "#lib/images/lentokonepeli-x.jpg?w=1920;1024;512&enhanced"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
+	import Screenshot from "#lib/Screenshot.svelte"
 </script>
 
 <ProjectPage project={projects.lentokonepeliX}>
+	<Screenshot
+		src={screenshot}
+		alt="Two planes in a dogfight, with a kill feed, a debug log and a minimap in the corners"
+	/>
 	<p>
 		The engine has inheritance based game objects, physics on a fixed 60 Hz
 		timestep with interpolated rendering, and collision detection for convex
