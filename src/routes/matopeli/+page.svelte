@@ -1,30 +1,14 @@
 <script lang="ts">
 	import matopeliVideo from "#lib/images/matopeli.mp4"
-	import { resolve } from "$app/paths"
+	import ProjectPage from "#lib/ProjectPage.svelte"
+	import { projects } from "#lib/projects.ts"
+	import Video from "#lib/Video.svelte"
 </script>
 
-<svelte:head>
-	<title>Matopeli</title>
-	<meta name="description" content="Matopeli info page" />
-</svelte:head>
-
-<main class="mx-auto flex max-w-7xl min-w-0 flex-col gap-2 p-4">
-	<a href={resolve("/")} class="text-lg text-blue-700 hover:underline">Back</a>
-	<section>
-		<h1 class="my-4 text-3xl font-semibold">Matopeli</h1>
-		<p class="mb-4 max-w-[700px]">
-			Matopeli is a twin-stick horde survival multiplayer shooter where you play
-			as a centipede. You have lots of hands so why not use them?
-		</p>
-		<p class="mb-4">Will be coming to PC, Android and iOS. At some point.</p>
-	</section>
-	<video
-		src={matopeliVideo}
-		width="1280"
-		height="720"
-		controls
-		autoplay
-		loop
-		muted
-	></video>
-</main>
+<ProjectPage project={projects.matopeli}>
+	<p>
+		You have lots of hands so why not use them? Will be coming to PC, Android
+		and iOS. At some point.
+	</p>
+	<Video src={matopeliVideo} autoplay />
+</ProjectPage>

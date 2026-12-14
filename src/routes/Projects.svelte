@@ -1,83 +1,33 @@
 <script lang="ts">
-	import dawdleBlockThumb from "#lib/images/dawdle-block-thumb.png"
-	import lentokonepelixThumb from "#lib/images/lentokonepeli-x-thumb.png"
-	import matopeliThumb from "#lib/images/matopeli-thumb.png"
-	import swagmanThumb from "#lib/images/swag-man-thumb.png"
-	import theBouncingBallThumb from "#lib/images/thebouncingball-thumb.png"
-	import { resolve } from "$app/paths"
-
-	interface Project {
-		name: string
-		thumb: string
-		href: string
-		tags: string[]
-	}
-	const projects: Project[] = [
-		{
-			name: "Matopeli",
-			thumb: matopeliThumb,
-			href: resolve("/matopeli"),
-			tags: ["Game", "Rust", "Bevy", "Multiplayer", "Multiplatform"],
-		},
-		{
-			name: "Dawdle Block",
-			thumb: dawdleBlockThumb,
-			href: "https://github.com/eero-lehtinen/dawdle-block",
-			tags: [
-				"Browser extension",
-				"Preact",
-				"TypeScript",
-				"Jest",
-				"Material-UI",
-				"Webpack",
-			],
-		},
-		{
-			name: "Lentokonepeli-X",
-			thumb: lentokonepelixThumb,
-			href: "https://github.com/eero-lehtinen/lentokonepeli-x",
-			tags: ["Game", "C++", "Windows", "Multiplayer"],
-		},
-		{
-			name: "Swag-Man",
-			thumb: swagmanThumb,
-			href: "https://github.com/eero-lehtinen/swag-man",
-			tags: ["Game", "Java", "Singleplayer"],
-		},
-		{
-			name: "TheBouncingBall",
-			thumb: theBouncingBallThumb,
-			href: "https://web.archive.org/web/20240106202613/https://play.google.com/store/apps/details?id=com.SGNG.TheBouncingBall&hl=en&gl=US",
-			tags: ["Game", "Unity", "UnityScript", "C#", "Android", "Singleplayer"],
-		},
-	]
+	import { projects } from "#lib/projects.ts"
 </script>
 
-<section class="mx-auto flex max-w-[700px] flex-col items-stretch">
-	<h2 class="m-4 mx-auto text-4xl font-semibold">Projects</h2>
-	<div class="flex flex-col gap-2">
-		{#each projects as project (project.name)}
+<section class="mx-auto flex w-full max-w-[760px] flex-col items-stretch">
+	<h2 class="mx-4 mb-2 border-b-2 border-gray-400 pb-2 text-3xl font-semibold">
+		Projects
+	</h2>
+	<div class="flex flex-col">
+		{#each Object.values(projects) as project (project.name)}
 			<a
 				href={project.href}
-				class="flex gap-4 rounded-lg p-5 hover:bg-gray-300"
+				class="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 rounded-lg p-4 hover:bg-gray-300 sm:grid-cols-[3.5rem_1fr_auto]"
 			>
-				<img
-					class="size-16 rounded-lg"
-					src={project.thumb}
-					alt={`${project.name} thumbnail`}
-					width="64"
-					height="64"
-				/>
-				<div class="flex flex-col justify-between">
+				<span
+					class="col-span-2 text-gray-600 tabular-nums sm:col-span-1 sm:pt-1 sm:text-lg"
+				>
+					{project.startYear}
+				</span>
+				<span class="flex flex-col gap-1">
 					<h3 class="text-2xl font-semibold">{project.name}</h3>
-					<div class="flex flex-wrap gap-1">
-						{#each project.tags as tag (tag)}
-							<div class="rounded-sm border-2 border-gray-400 px-1 py-0">
-								{tag}
-							</div>
-						{/each}
-					</div>
-				</div>
+					<span class="text-gray-800">{project.summary}</span>
+				</span>
+				<img
+					class="size-14 rounded-lg"
+					src={project.thumb}
+					alt=""
+					width="56"
+					height="56"
+				/>
 			</a>
 		{/each}
 	</div>
