@@ -20,7 +20,7 @@
 	</p>
 	<p>
 		I wrote this at 16, so the code is full of circular dependencies and
-		unnecessary if-statement chains, but the game itself works well.
+		unnecessary if-statement chains.
 	</p>
 	<p>
 		The jar is on the

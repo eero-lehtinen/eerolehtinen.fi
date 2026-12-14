@@ -11,9 +11,9 @@
 		of the week.
 	</p>
 	<p>
-		The rewrite is complete but was never released. Chrome's Manifest V3 removed
-		the background pages the extension is built on, so there was no reason to
-		update the published version, which is still the original jQuery one.
+		The rewrite was finished but never released, because Chrome's Manifest V3
+		removed the background pages it depends on. The published version is still
+		the jQuery one.
 	</p>
 	<p>
 		The

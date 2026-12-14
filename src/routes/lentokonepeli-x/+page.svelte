@@ -6,8 +6,8 @@
 <ProjectPage project={projects.lentokonepeliX}>
 	<p>
 		The engine has inheritance based game objects and its own collision
-		detection and physics. The networking has noticeable latency, because
-		client-side prediction is hard to get right with projectile weapons.
+		detection and physics. There is no client-side prediction, because it is
+		hard to get right with projectile weapons, so input latency is noticeable.
 	</p>
 	<p>
 		The game runs on Windows. Builds are on the

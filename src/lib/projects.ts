@@ -20,7 +20,7 @@ export const projects = {
 		startYear: 2024,
 		thumb: matopeliThumb,
 		summary:
-			"A multiplayer shooter where you play as a centipede fighting off hordes of enemies. Written in Rust with the Bevy game engine, so that the same code runs on PC, Android and iOS.",
+			"A multiplayer shooter where you play as a centipede fighting off hordes of enemies. Written in Rust with the Bevy game engine for PC and mobile.",
 		href: resolve("/matopeli"),
 	},
 	dawdleBlock: {
@@ -36,7 +36,7 @@ export const projects = {
 		startYear: 2018,
 		thumb: lentokonepelixThumb,
 		summary:
-			"An online multiplayer game where players fight each other in planes. Written in C++ on a self-made game engine that handles physics and collisions, with SFML for graphics and sound and RakNet for keeping the players in sync over the network.",
+			"An online multiplayer game where players fight each other in planes. Written in C++ on a self-made game engine that handles physics and collisions, with SFML for graphics and sound and RakNet for networking.",
 		href: resolve("/lentokonepeli-x"),
 	},
 	swagMan: {
@@ -44,7 +44,7 @@ export const projects = {
 		startYear: 2016,
 		thumb: swagmanThumb,
 		summary:
-			"A faithful recreation of the classic Pac-Man arcade game, written in Java. All the original game mechanics are rebuilt from scratch to match the original as closely as possible.",
+			"A recreation of the Pac-Man arcade game in Java, with mechanics matching the original.",
 		href: resolve("/swag-man"),
 	},
 	theBouncingBall: {
@@ -52,7 +52,7 @@ export const projects = {
 		startYear: 2014,
 		thumb: theBouncingBallThumb,
 		summary:
-			"A mobile game for Android where you power up a bouncing ball with upgrades and compete with friends for high scores. Made with the Unity game engine, scripted in UnityScript and C#, and published on Google Play.",
+			"An Android game where you upgrade a bouncing ball and compete with friends for high scores. Made with Unity, using UnityScript and C#, and published on Google Play.",
 		href: resolve("/thebouncingball"),
 	},
 } satisfies Record<string, Project>
