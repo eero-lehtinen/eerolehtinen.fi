@@ -1,9 +1,9 @@
 <script lang="ts">
-	import dawdleBlockThumb from "$lib/images/dawdle-block-thumb.png"
-	import lentokonepelixThumb from "$lib/images/lentokonepeli-x-thumb.png"
-	import matopeliThumb from "$lib/images/matopeli-thumb.png"
-	import swagmanThumb from "$lib/images/swag-man-thumb.png"
-	import theBouncingBallThumb from "$lib/images/thebouncingball-thumb.png"
+	import dawdleBlockThumb from "#lib/images/dawdle-block-thumb.png"
+	import lentokonepelixThumb from "#lib/images/lentokonepeli-x-thumb.png"
+	import matopeliThumb from "#lib/images/matopeli-thumb.png"
+	import swagmanThumb from "#lib/images/swag-man-thumb.png"
+	import theBouncingBallThumb from "#lib/images/thebouncingball-thumb.png"
 
 	interface Project {
 		name: string

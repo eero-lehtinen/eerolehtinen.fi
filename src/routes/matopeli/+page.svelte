@@ -1,5 +1,5 @@
 <script lang="ts">
-	import matopeliVideo from "$lib/images/matopeli.mp4"
+	import matopeliVideo from "#lib/images/matopeli.mp4"
 </script>
 
 <svelte:head>

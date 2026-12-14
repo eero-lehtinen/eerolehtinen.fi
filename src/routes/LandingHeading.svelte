@@ -1,7 +1,7 @@
 <script>
-	import github from "$lib/images/github.png"
-	import linkedin from "$lib/images/linkedin.png"
-	import mail from "$lib/images/mail.png"
+	import github from "#lib/images/github.png"
+	import linkedin from "#lib/images/linkedin.png"
+	import mail from "#lib/images/mail.png"
 </script>
 
 <section class="flex flex-col items-center gap-4">
