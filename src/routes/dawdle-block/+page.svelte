@@ -11,8 +11,9 @@
 		of the week.
 	</p>
 	<p>
-		Development stopped in 2022. Chrome's Manifest V3 removed the background
-		pages the extension was built on, and the rewrite was never finished.
+		The rewrite is complete but was never released. Chrome's Manifest V3 removed
+		the background pages the extension is built on, so there was no reason to
+		update the published version, which is still the original jQuery one.
 	</p>
 	<p>
 		The

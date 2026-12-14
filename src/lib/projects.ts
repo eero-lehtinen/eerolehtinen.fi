@@ -19,7 +19,7 @@ export const projects = {
 		startYear: 2024,
 		thumb: matopeliThumb,
 		summary:
-			"A twin-stick horde survival multiplayer shooter where you play as a centipede. Written in Rust on the Bevy engine, targeting PC, Android and iOS.",
+			"A multiplayer shooter where you play as a centipede fighting off hordes of enemies. Written in Rust with the Bevy game engine, so that the same code runs on PC, Android and iOS.",
 		href: resolve("/matopeli"),
 	},
 	dawdleBlock: {
@@ -27,7 +27,7 @@ export const projects = {
 		startYear: 2019,
 		thumb: dawdleBlockThumb,
 		summary:
-			"A browser extension for limiting time spent on unproductive sites, published for Chrome and Firefox. First written with jQuery, then partly rewritten in TypeScript with Preact, Material-UI, Webpack and Jest.",
+			"A browser extension for Chrome and Firefox that limits the time you spend on distracting websites. First built with jQuery, then rebuilt with TypeScript and React, with automated Jest tests, to make it easier to maintain and extend.",
 		href: resolve("/dawdle-block"),
 	},
 	lentokonepeliX: {
@@ -35,7 +35,7 @@ export const projects = {
 		startYear: 2018,
 		thumb: lentokonepelixThumb,
 		summary:
-			"A multiplayer arena shooter with planes, written in C++ on a game engine built from scratch. SFML handles rendering and audio, RakNet the realtime networking.",
+			"An online multiplayer game where players fight each other in planes. Written in C++ on a self-made game engine that handles physics and collisions, with SFML for graphics and sound and RakNet for keeping the players in sync over the network.",
 		href: resolve("/lentokonepeli-x"),
 	},
 	swagMan: {
@@ -43,7 +43,7 @@ export const projects = {
 		startYear: 2016,
 		thumb: swagmanThumb,
 		summary:
-			"A Pac-Man clone written in Java in about two weeks, with the goal of imitating the original as closely as possible.",
+			"A faithful recreation of the classic Pac-Man arcade game, written in Java. All the original game mechanics are rebuilt from scratch to match the original as closely as possible.",
 		href: resolve("/swag-man"),
 	},
 	theBouncingBall: {
@@ -51,7 +51,7 @@ export const projects = {
 		startYear: 2015,
 		thumb: theBouncingBallThumb,
 		summary:
-			"An Android game made with Unity, scripted in UnityScript and C#, and published on Google Play.",
+			"A mobile game for Android where you power up a bouncing ball with upgrades and compete with friends for high scores. Made with the Unity game engine, scripted in UnityScript and C#, and published on Google Play.",
 		href: resolve("/thebouncingball"),
 	},
 } satisfies Record<string, Project>
