@@ -4,6 +4,7 @@
 	import matopeliThumb from "#lib/images/matopeli-thumb.png"
 	import swagmanThumb from "#lib/images/swag-man-thumb.png"
 	import theBouncingBallThumb from "#lib/images/thebouncingball-thumb.png"
+	import { resolve } from "$app/paths"
 
 	interface Project {
 		name: string
@@ -15,7 +16,7 @@
 		{
 			name: "Matopeli",
 			thumb: matopeliThumb,
-			href: "/matopeli",
+			href: resolve("/matopeli"),
 			tags: ["Game", "Rust", "Bevy", "Multiplayer", "Multiplatform"],
 		},
 		{

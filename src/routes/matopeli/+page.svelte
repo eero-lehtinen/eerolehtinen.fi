@@ -1,5 +1,6 @@
 <script lang="ts">
 	import matopeliVideo from "#lib/images/matopeli.mp4"
+	import { resolve } from "$app/paths"
 </script>
 
 <svelte:head>
@@ -8,7 +9,7 @@
 </svelte:head>
 
 <main class="mx-auto flex max-w-[1280px] min-w-0 flex-col gap-2 p-4">
-	<a href="./" class="text-lg text-blue-700 hover:underline">Back</a>
+	<a href={resolve("/")} class="text-lg text-blue-700 hover:underline">Back</a>
 	<section>
 		<h1 class="my-4 text-3xl font-semibold">Matopeli</h1>
 		<p class="mb-4 max-w-[700px]">
@@ -25,5 +26,5 @@
 		autoplay
 		loop
 		muted
-	> </video>
+	></video>
 </main>
