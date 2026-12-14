@@ -21,12 +21,11 @@
 					<h3 class="text-2xl font-semibold">{project.name}</h3>
 					<span class="text-gray-800">{project.summary}</span>
 				</span>
-				<img
+				<enhanced:img
 					class="size-14 rounded-lg"
 					src={project.thumb}
+					sizes="56px"
 					alt=""
-					width="56"
-					height="56"
 				/>
 			</a>
 		{/each}

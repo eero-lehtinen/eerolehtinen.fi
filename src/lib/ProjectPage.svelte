@@ -31,12 +31,11 @@
 		All projects
 	</a>
 	<header class="flex items-center gap-4">
-		<img
+		<enhanced:img
 			class="size-16 rounded-lg"
 			src={project.thumb}
+			sizes="64px"
 			alt=""
-			width="64"
-			height="64"
 		/>
 		<div>
 			<h1 class="text-4xl font-semibold">{project.name}</h1>

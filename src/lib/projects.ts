@@ -1,14 +1,15 @@
-import dawdleBlockThumb from "#lib/images/dawdle-block-thumb.png"
-import lentokonepelixThumb from "#lib/images/lentokonepeli-x-thumb.png"
-import matopeliThumb from "#lib/images/matopeli-thumb.png"
-import swagmanThumb from "#lib/images/swag-man-thumb.png"
-import theBouncingBallThumb from "#lib/images/thebouncingball-thumb.png"
+import type { Picture } from "@sveltejs/enhanced-img"
+import dawdleBlockThumb from "#lib/images/dawdle-block-thumb.png?w=64&enhanced"
+import lentokonepelixThumb from "#lib/images/lentokonepeli-x-thumb.png?w=64&enhanced"
+import matopeliThumb from "#lib/images/matopeli-thumb.png?w=192;128;64&enhanced"
+import swagmanThumb from "#lib/images/swag-man-thumb.png?w=64&enhanced"
+import theBouncingBallThumb from "#lib/images/thebouncingball-thumb.png?w=64&enhanced"
 import { resolve } from "$app/paths"
 
 export interface Project {
 	name: string
 	startYear: number
-	thumb: string
+	thumb: Picture
 	summary: string
 	href: string
 }
