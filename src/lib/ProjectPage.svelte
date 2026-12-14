@@ -1,9 +1,25 @@
 <script lang="ts">
+	import PhotoSwipeLightbox from "photoswipe/lightbox"
 	import type { Snippet } from "svelte"
+	import { onMount } from "svelte"
 	import { resolve } from "$app/paths"
 	import type { Project } from "./projects.ts"
+	import "photoswipe/style.css"
 
 	let { project, children }: { project: Project; children: Snippet } = $props()
+
+	let content = $state<HTMLElement>()
+
+	onMount(() => {
+		const lightbox = new PhotoSwipeLightbox({
+			gallery: content,
+			children: "a[data-pswp-width]",
+			padding: { top: 16, bottom: 16, left: 16, right: 16 },
+			pswpModule: () => import("photoswipe"),
+		})
+		lightbox.init()
+		return () => lightbox.destroy()
+	})
 </script>
 
 <svelte:head>
@@ -44,6 +60,7 @@
 	</header>
 	<p class="text-lg">{project.summary}</p>
 	<div
+		bind:this={content}
 		class="flex flex-col gap-4 text-gray-800 [&_a]:text-blue-700 [&_a:hover]:underline"
 	>
 		{@render children()}
