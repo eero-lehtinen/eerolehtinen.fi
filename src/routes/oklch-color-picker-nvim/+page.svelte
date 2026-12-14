@@ -1,0 +1,37 @@
+<script lang="ts">
+	import screenshot from "#lib/images/oklch-color-picker-nvim.png?w=2088;1024;512&enhanced"
+	import ProjectPage from "#lib/ProjectPage.svelte"
+	import { projects } from "#lib/projects.ts"
+	import Screenshot from "#lib/Screenshot.svelte"
+	import { resolve } from "$app/paths"
+</script>
+
+<ProjectPage project={projects.oklchColorPickerNvim}>
+	<p>
+		A terminal doesn't have the resolution for a good color picker, so the
+		plugin opens a separate graphical
+		<a href={resolve("/oklch-color-picker")}>picker application</a>
+		and writes the edited color back to the buffer in its original format.
+	</p>
+	<Screenshot
+		src={screenshot}
+		alt="Neovim with highlighted colors in different formats, and the picker application open on top of it"
+	/>
+	<p>
+		It recognizes hex colors, CSS functions, hex literals, Tailwind classes,
+		plain lists of numbers and user-defined formats, and it can also show colors
+		reported by language servers. Highlighting is asynchronous and only
+		processes the visible lines.
+	</p>
+	<p>
+		The picker and a color parsing library are downloaded automatically from the
+		picker's releases, with prebuilt binaries for Linux, macOS and Windows.
+	</p>
+	<p>
+		The source is on
+		<a href="https://github.com/eero-lehtinen/oklch-color-picker.nvim">
+			GitHub
+		</a
+		>.
+	</p>
+</ProjectPage>

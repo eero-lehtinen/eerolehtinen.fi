@@ -1,0 +1,37 @@
+<script lang="ts">
+	import monthView from "#lib/images/obsidian-tasks-calendar.png?w=1576;1024;512&enhanced"
+	import ProjectPage from "#lib/ProjectPage.svelte"
+	import { projects } from "#lib/projects.ts"
+	import Screenshot from "#lib/Screenshot.svelte"
+</script>
+
+<ProjectPage project={projects.obsidianTasksCalendar}>
+	<p>
+		It works with the
+		<a href="https://publish.obsidian.md/tasks/Introduction">Tasks plugin</a>
+		and uses its date syntax, task editor and recurring tasks. It also works
+		with plain Markdown checkboxes, on desktop and mobile.
+	</p>
+	<Screenshot
+		src={monthView}
+		alt="Month view with tasks on each day and an overdue task below the calendar"
+	/>
+	<p>
+		Tasks can be dragged to another day to reschedule them, or reordered within
+		a day. The calendar can be filtered with Tasks queries and a text search,
+		and embedded in a note as a code block.
+	</p>
+	<p>
+		I made it with AI coding agents and didn't write the code by hand. I
+		described what I wanted, tried the result in Obsidian and gave feedback
+		until it worked well. The code has unit tests, type checking and linting.
+	</p>
+	<p>
+		It can be installed with BRAT or from a GitHub release. Instructions and the
+		source are on
+		<a href="https://github.com/eero-lehtinen/obsidian-tasks-calendar">
+			GitHub
+		</a
+		>.
+	</p>
+</ProjectPage>
