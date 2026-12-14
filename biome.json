@@ -6,7 +6,7 @@
 		"useIgnoreFile": true
 	},
 	"files": {
-		"includes": ["**", "!static"]
+		"includes": ["**", "!static", "!pnpm-workspace.yaml"]
 	},
 	"formatter": {
 		"enabled": true,
