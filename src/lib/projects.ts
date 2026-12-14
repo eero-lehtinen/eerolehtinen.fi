@@ -48,7 +48,7 @@ export const projects = {
 	},
 	theBouncingBall: {
 		name: "TheBouncingBall",
-		startYear: 2015,
+		startYear: 2014,
 		thumb: theBouncingBallThumb,
 		summary:
 			"A mobile game for Android where you power up a bouncing ball with upgrades and compete with friends for high scores. Made with the Unity game engine, scripted in UnityScript and C#, and published on Google Play.",
