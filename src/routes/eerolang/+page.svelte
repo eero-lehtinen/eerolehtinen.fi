@@ -2,24 +2,34 @@
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 
-	const sample = `fn fibonacci(x) {
-    if x <= 1 {
-        return x
-    }
-    return fibonacci(x - 1) + fibonacci(x - 2)
-}
+	const span = (color: string) => (text: string) =>
+		`<span class="${color}">${text}</span>`
+	const kw = span("text-purple-300")
+	const fn = span("text-sky-300")
+	const str = span("text-green-300")
+	const num = span("text-orange-300")
 
-print("Fibonacci of 6 is", fibonacci(6))
-
-squares := list()
-for i in range(10) {
-    push(squares, i * i)
-}
-
-for i, val in squares {
-    size := val > 20 and "big" or "small"
-    print("Index:", i, "Value:", val, "is", size)
-}`
+	// Highlighted by hand, since no syntax highlighter knows the language.
+	const sample = [
+		`${kw("fn")} ${fn("fibonacci")}(x) {`,
+		`    ${kw("if")} x &lt;= ${num("1")} {`,
+		`        ${kw("return")} x`,
+		`    }`,
+		`    ${kw("return")} ${fn("fibonacci")}(x - ${num("1")}) + ${fn("fibonacci")}(x - ${num("2")})`,
+		`}`,
+		``,
+		`${fn("print")}(${str('"Fibonacci of 6 is"')}, ${fn("fibonacci")}(${num("6")}))`,
+		``,
+		`squares := ${fn("list")}()`,
+		`${kw("for")} i ${kw("in")} ${fn("range")}(${num("10")}) {`,
+		`    ${fn("push")}(squares, i * i)`,
+		`}`,
+		``,
+		`${kw("for")} i, val ${kw("in")} squares {`,
+		`    size := val &gt; ${num("20")} ${kw("and")} ${str('"big"')} ${kw("or")} ${str('"small"')}`,
+		`    ${fn("print")}(${str('"Index:"')}, i, ${str('"Value:"')}, val, ${str('"is"')}, size)`,
+		`}`,
+	].join("\n")
 </script>
 
 <ProjectPage project={projects.eerolang}>
@@ -40,7 +50,7 @@ for i, val in squares {
 	</p>
 	<pre
 		class="overflow-x-auto rounded-lg bg-gray-800 p-4 text-sm text-gray-100"
-	>{sample}</pre>
+	>{@html sample}</pre>
 	<p>
 		Values are heap allocated and garbage collected, except small integers,
 		which are stored in tagged pointers like in V8. It runs about as fast as
