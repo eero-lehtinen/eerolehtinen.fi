@@ -1,11 +1,11 @@
 <script>
-	import mail from "$lib/images/mail.png"
 	import github from "$lib/images/github.png"
 	import linkedin from "$lib/images/linkedin.png"
+	import mail from "$lib/images/mail.png"
 </script>
 
 <section class="flex flex-col items-center gap-4">
-	<h1 class="mb-4 mt-12 text-center text-6xl font-bold">Eero Lehtinen</h1>
+	<h1 class="mt-12 mb-4 text-center text-6xl font-bold">Eero Lehtinen</h1>
 	<a class="flex items-center gap-2" href="mailto:eero@eerolehtinen.fi">
 		<img src={mail} alt="Email" width="24" height="24" />
 		eero@eerolehtinen.fi

@@ -1,9 +1,10 @@
 <script lang="ts">
-	import matopeliThumb from "$lib/images/matopeli-thumb.png"
 	import dawdleBlockThumb from "$lib/images/dawdle-block-thumb.png"
 	import lentokonepelixThumb from "$lib/images/lentokonepeli-x-thumb.png"
+	import matopeliThumb from "$lib/images/matopeli-thumb.png"
 	import swagmanThumb from "$lib/images/swag-man-thumb.png"
 	import theBouncingBallThumb from "$lib/images/thebouncingball-thumb.png"
+
 	interface Project {
 		name: string
 		thumb: string
@@ -68,7 +69,7 @@
 					<h3 class="text-2xl font-semibold">{project.name}</h3>
 					<div class="flex flex-wrap gap-1">
 						{#each project.tags as tag}
-							<div class="rounded border-2 border-gray-400 px-1 py-0">
+							<div class="rounded-sm border-2 border-gray-400 px-1 py-0">
 								{tag}
 							</div>
 						{/each}
