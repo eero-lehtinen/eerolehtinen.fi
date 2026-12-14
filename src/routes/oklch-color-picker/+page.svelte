@@ -26,9 +26,9 @@
 		literals or plain lists of numbers.
 	</p>
 	<p>
-		The same code is compiled to WebAssembly for the
-		<a href="https://oklch.eerolehtinen.fi/">web demo</a>. Native builds are on
-		the
+		It also runs in the browser at
+		<a href="https://oklch.eerolehtinen.fi/">oklch.eerolehtinen.fi</a>, compiled
+		to WebAssembly from the same code. Native builds are on the
 		<a href="https://github.com/eero-lehtinen/oklch-color-picker/releases">
 			releases page
 		</a>
