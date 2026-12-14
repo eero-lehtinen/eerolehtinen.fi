@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import github from "#lib/images/github.png"
 	import linkedin from "#lib/images/linkedin.png"
 	import mail from "#lib/images/mail.png"

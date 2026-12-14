@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-	<title>Home</title>
+	<title>Eero Lehtinen</title>
 	<meta
 		name="description"
 		content="Eero Lehtinen - Software Developer - Home Page"

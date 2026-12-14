@@ -4,6 +4,6 @@
 	let { children } = $props()
 </script>
 
-<div class="app p-4">
+<div class="p-4">
 	{@render children()}
 </div>

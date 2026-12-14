@@ -65,6 +65,8 @@
 					class="size-16 rounded-lg"
 					src={project.thumb}
 					alt={`${project.name} thumbnail`}
+					width="64"
+					height="64"
 				/>
 				<div class="flex flex-col justify-between">
 					<h3 class="text-2xl font-semibold">{project.name}</h3>
