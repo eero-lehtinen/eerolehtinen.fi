@@ -55,7 +55,7 @@
 <section class="mx-auto flex max-w-[700px] flex-col items-stretch">
 	<h2 class="m-4 mx-auto text-4xl font-semibold">Projects</h2>
 	<div class="flex flex-col gap-2">
-		{#each projects as project}
+		{#each projects as project (project.name)}
 			<a
 				href={project.href}
 				class="flex gap-4 rounded-lg p-5 hover:bg-gray-300"
@@ -68,7 +68,7 @@
 				<div class="flex flex-col justify-between">
 					<h3 class="text-2xl font-semibold">{project.name}</h3>
 					<div class="flex flex-wrap gap-1">
-						{#each project.tags as tag}
+						{#each project.tags as tag (tag)}
 							<div class="rounded-sm border-2 border-gray-400 px-1 py-0">
 								{tag}
 							</div>

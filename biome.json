@@ -20,6 +20,7 @@
 		"rules": {
 			"preset": "recommended",
 			"nursery": {
+				"useSvelteRequireEachKey": "error",
 				"useTailwindSortedClasses": "error",
 				"noTailwindConflictingClasses": "error",
 				"noTailwindLegacyUtilities": "error"
