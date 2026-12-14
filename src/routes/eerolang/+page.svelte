@@ -9,7 +9,8 @@
 	const str = span("text-green-300")
 	const num = span("text-orange-300")
 
-	// Highlighted by hand, since no syntax highlighter knows the language.
+	// Highlighted by hand: the language only has a tree-sitter grammar, and
+	// highlighters for the web such as Shiki need a TextMate one.
 	const sample = [
 		`${kw("fn")} ${fn("fibonacci")}(x) {`,
 		`    ${kw("if")} x &lt;= ${num("1")} {`,
