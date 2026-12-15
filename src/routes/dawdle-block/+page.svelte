@@ -2,6 +2,7 @@
 	import GitHubLink from "#lib/GitHubLink.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
+	import TryLink from "#lib/TryLink.svelte"
 </script>
 
 <ProjectPage project={projects.dawdleBlock}>
@@ -17,11 +18,16 @@
 		removed the background pages it depended on, and the published jQuery
 		version was eventually removed from Chrome for the same reason.
 	</p>
-	<GitHubLink repo="eero-lehtinen/dawdle-block">
-		The
-		<a href="https://addons.mozilla.org/en-US/firefox/addon/dawdle_block/">
-			Firefox add-on
-		</a>
-		is still available.
-	</GitHubLink>
+	<div class="flex flex-col items-start gap-2">
+		<div class="flex flex-wrap items-center gap-3">
+			<TryLink
+				href="https://addons.mozilla.org/en-US/firefox/addon/dawdle_block/"
+				label="Get Firefox add-on"
+			/>
+			<GitHubLink repo="eero-lehtinen/dawdle-block" />
+		</div>
+		<p class="text-sm text-gray-600">
+			No longer available on Chrome due to manifest incompatibility.
+		</p>
+	</div>
 </ProjectPage>
