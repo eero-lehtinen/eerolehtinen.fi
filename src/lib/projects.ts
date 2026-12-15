@@ -81,7 +81,7 @@ export const projects = {
 		startYear: 2018,
 		thumb: lentokonepelixThumb,
 		summary:
-			"An online multiplayer game where players fight each other in planes. Written in C++ on a self-made game engine, with SFML for graphics and sound and RakNet for networking.",
+			"An online multiplayer game where players fight each other in planes. Written in C+\u2060+ on a self-made game engine, with SFML for graphics and sound and RakNet for networking.",
 		href: resolve("/lentokonepeli-x"),
 	},
 	swagMan: {
