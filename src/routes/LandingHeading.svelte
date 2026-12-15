@@ -14,7 +14,10 @@
 		alt="Eero Lehtinen"
 	/>
 	<div class="flex flex-col items-start">
-		<h1 class="mb-2.5 text-5xl font-bold sm:text-6xl">Eero Lehtinen</h1>
+		<h1 class="text-5xl font-bold sm:text-6xl">Eero Lehtinen</h1>
+		<p class="mt-1 mb-2 text-xl font-medium text-gray-600">
+			Software Developer
+		</p>
 		<a class={linkClass} href="mailto:eero@eerolehtinen.fi">
 			<enhanced:img class="size-6" src="#lib/images/mail.png" alt="Email" />
 			eero@eerolehtinen.fi
