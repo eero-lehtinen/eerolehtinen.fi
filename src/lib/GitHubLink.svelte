@@ -23,11 +23,14 @@
 		<span>{repo}</span>
 		{#if stars}
 			<span
-				class="inline-flex items-center gap-1 border-l border-gray-400 pl-2.5 text-sm text-gray-700 tabular-nums"
+				class="inline-flex items-center gap-1 border-l border-gray-400 pl-2.5 text-sm leading-none text-gray-700 tabular-nums"
 			>
 				<svg
-					class="size-4 fill-amber-500"
+					class="size-3.5 shrink-0 fill-amber-400 stroke-amber-700"
 					viewBox="0 0 20 20"
+					stroke-width="2"
+					stroke-linejoin="round"
+					paint-order="stroke"
 					aria-hidden="true"
 				>
 					<path
