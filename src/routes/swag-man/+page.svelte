@@ -7,10 +7,10 @@
 <ProjectPage project={projects.swagMan}>
 	<Player />
 	<p>
-		The original Java program runs in the browser through CheerpJ, so the first
-		start takes a while. Click the game to give it keyboard focus, then use the
-		arrow keys or WASD to move, Enter to select and plus and minus to change the
-		volume.
+		The original Java program runs in the browser through CheerpJ, so it takes a
+		while to load the first time. Click the game to give it keyboard focus, then
+		use the arrow keys or WASD to move, Enter to select, and + and - to adjust
+		the volume.
 	</p>
 	<p>
 		Made in about two weeks, with the mechanics recreated based on The Pac-Man
@@ -23,7 +23,7 @@
 		unnecessary if-statement chains.
 	</p>
 	<p>
-		The jar is on the
+		The JAR file is on the
 		<a href="https://github.com/eero-lehtinen/swag-man/releases/tag/v1.0">
 			releases page
 		</a>

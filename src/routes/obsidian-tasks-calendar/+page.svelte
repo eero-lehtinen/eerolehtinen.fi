@@ -7,10 +7,10 @@
 
 <ProjectPage project={projects.obsidianTasksCalendar}>
 	<p>
-		It works with the
-		<a href="https://publish.obsidian.md/tasks/Introduction">Tasks plugin</a>
-		and uses its date syntax, task editor and recurring tasks. It also works
-		with plain Markdown checkboxes, on desktop and mobile.
+		It works on desktop and mobile with the
+		<a href="https://publish.obsidian.md/tasks/Introduction">Tasks plugin</a>,
+		using its date syntax and task editor and supporting its recurring tasks. It
+		also works with plain Markdown checkboxes.
 	</p>
 	<Screenshot
 		src={monthView}
@@ -22,9 +22,9 @@
 		and embedded in a note as a code block.
 	</p>
 	<p>
-		I made it with AI coding agents and didn't write the code by hand. I
-		described what I wanted, tried the result in Obsidian and gave feedback
-		until it worked well. The code has unit tests, type checking and linting.
+		I didn't write any of the code by hand. I described what I wanted, tried the
+		result in Obsidian and gave feedback until it worked well. The code has unit
+		tests, type checking and linting.
 	</p>
 	<p>
 		It can be installed with BRAT or from a GitHub release. Instructions and the

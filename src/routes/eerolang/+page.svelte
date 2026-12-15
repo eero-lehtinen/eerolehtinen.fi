@@ -44,10 +44,10 @@
 		in it.
 	</p>
 	<p>
-		The language is close to Python: types are checked at run time, and lists
-		and maps can hold any type. The syntax combines declarations from Go, loops
-		and logical expressions from Lua, and functions and braces from Rust.
-		Statements need no newlines or semicolons between them.
+		The language is close to Python: types are checked at runtime, and lists and
+		maps can hold any type. The syntax combines declarations from Go, loops and
+		logical expressions from Lua, and functions and braces from Rust. Statements
+		need no newlines or semicolons between them.
 	</p>
 	<pre
 		class="overflow-x-auto rounded-lg bg-gray-800 p-4 text-sm text-gray-100"
@@ -57,7 +57,7 @@
 		which are stored in tagged pointers like in V8. It runs about as fast as
 		Python. Scripts can be stepped through one instruction at a time, and the
 		interpreter can be embedded in a Rust program as a library. There is also a
-		tree-sitter grammar for highlighting in Neovim.
+		tree-sitter grammar for syntax highlighting in Neovim.
 	</p>
 	<p>
 		The source is on

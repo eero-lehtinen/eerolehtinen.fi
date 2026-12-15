@@ -25,7 +25,7 @@ export const projects = {
 		startYear: 2026,
 		thumb: workoutLoggerThumb,
 		summary:
-			"A local-first strength training logger for web and Android. I built it in a few nights with AI coding agents and spec-driven development, and it has everything I need for daily use: exercise history, charts, sync between devices and backups. Written in TypeScript with React. Data is stored in SQLite on the device.",
+			"A local-first strength training logger for web and Android, built in a few nights with AI coding agents and spec-driven development. Written in TypeScript with React and SQLite.",
 		href: resolve("/workout-logger"),
 	},
 	obsidianTasksCalendar: {
@@ -33,7 +33,7 @@ export const projects = {
 		startYear: 2026,
 		thumb: obsidianTasksCalendarThumb,
 		summary:
-			"An Obsidian plugin that shows Markdown tasks in month, week and day calendar views, where they can be completed, edited and rescheduled by dragging. Built with AI coding agents in TypeScript with React.",
+			"An Obsidian plugin that shows Markdown tasks in month, week and day calendar views, where you can complete and edit them, or drag them to reschedule. Built with AI coding agents in TypeScript with React.",
 		href: resolve("/obsidian-tasks-calendar"),
 	},
 	eerolang: {
@@ -41,7 +41,7 @@ export const projects = {
 		startYear: 2025,
 		thumb: eerolangThumb,
 		summary:
-			"A dynamically typed programming language written in Rust, with a tokenizer, a recursive descent parser, a one-pass bytecode compiler and a stack based virtual machine.",
+			"A dynamically typed programming language written in Rust, with a tokenizer, a recursive descent parser, a one-pass bytecode compiler and a stack-based virtual machine.",
 		href: resolve("/eerolang"),
 	},
 	oklchColorPickerNvim: {
@@ -49,7 +49,7 @@ export const projects = {
 		startYear: 2024,
 		thumb: oklchColorPickerNvimThumb,
 		summary:
-			"A Neovim plugin that highlights the colors in a buffer and opens the one under the cursor in a graphical picker. Written in Lua, with color parsing in Rust.",
+			"A Neovim plugin that highlights the colors in a buffer and opens the one under the cursor in its own graphical picker. Written in Lua, with color parsing in Rust.",
 		href: resolve("/oklch-color-picker-nvim"),
 	},
 	oklchColorPicker: {
@@ -57,7 +57,7 @@ export const projects = {
 		startYear: 2024,
 		thumb: oklchColorPickerThumb,
 		summary:
-			"The picker application for the Neovim plugin, which also works standalone and in the browser. Written in Rust with egui, and edits colors in the perceptual OKLCH color space.",
+			"The picker application for the Neovim plugin, which also works standalone and in the browser. Built in Rust with egui to edit colors in the perceptual OKLCH color space.",
 		href: resolve("/oklch-color-picker"),
 	},
 	matopeli: {
@@ -73,7 +73,7 @@ export const projects = {
 		startYear: 2019,
 		thumb: dawdleBlockThumb,
 		summary:
-			"A browser extension for Chrome and Firefox that limits the time you spend on distracting websites. First built with jQuery, then rebuilt with TypeScript and React, with automated Jest tests, to make it easier to maintain and extend.",
+			"A browser extension originally built for Chrome and Firefox that limits the time you spend on distracting websites. First built with jQuery, then rewritten in TypeScript and React with automated Jest tests.",
 		href: resolve("/dawdle-block"),
 	},
 	lentokonepeliX: {
@@ -81,7 +81,7 @@ export const projects = {
 		startYear: 2018,
 		thumb: lentokonepelixThumb,
 		summary:
-			"An online multiplayer game where players fight each other in planes. Written in C+\u2060+ on a self-made game engine, with SFML for graphics and sound and RakNet for networking.",
+			"An online multiplayer game where players fight each other in planes. Written in C+\u2060+ on a custom game engine, using SFML for graphics and sound, and RakNet for networking.",
 		href: resolve("/lentokonepeli-x"),
 	},
 	swagMan: {

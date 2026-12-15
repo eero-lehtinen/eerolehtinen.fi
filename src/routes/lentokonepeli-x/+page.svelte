@@ -11,11 +11,11 @@
 		alt="Two planes in a dogfight, with a kill feed, a debug log and a minimap in the corners"
 	/>
 	<p>
-		The engine has inheritance based game objects, physics on a fixed 60 Hz
+		The engine has inheritance-based game objects, physics on a fixed 60 Hz
 		timestep with interpolated rendering, and collision detection for convex
 		polygons using the separating axis theorem. It also includes positional
-		audio, a minimap, ini-based settings with rebindable keys, and menus, chat,
-		a scoreboard and a kill feed built with TGUI.
+		audio, a minimap and INI-based settings with rebindable keys. The menus,
+		chat, scoreboard and kill feed are built with TGUI.
 	</p>
 	<p>
 		Each client simulates its own plane, so the controls respond without network

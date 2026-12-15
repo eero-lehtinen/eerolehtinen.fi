@@ -27,9 +27,9 @@
 				<enhanced:img
 					class="size-6"
 					src="#lib/images/github.png"
-					alt="Github"
+					alt="GitHub"
 				/>
-				<span>Github</span>
+				<span>GitHub</span>
 			</a>
 			<a class={linkClass} href="https://www.linkedin.com/in/eero-lehtinen/">
 				<enhanced:img

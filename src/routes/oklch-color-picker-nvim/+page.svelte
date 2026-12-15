@@ -9,23 +9,25 @@
 <ProjectPage project={projects.oklchColorPickerNvim}>
 	<p>
 		A terminal doesn't have the resolution for a good color picker, so the
-		plugin opens a separate graphical
-		<a href={resolve("/oklch-color-picker")}>picker application</a>
-		and writes the edited color back to the buffer in its original format.
+		plugin opens
+		<a href={resolve("/oklch-color-picker")}>OKLCH Color Picker</a> in a
+		separate window and writes the edited color back to the buffer in its
+		original format.
 	</p>
 	<Screenshot
 		src={screenshot}
 		alt="Neovim with highlighted colors in different formats, and the picker application open on top of it"
 	/>
 	<p>
-		It recognizes hex colors, CSS functions, hex literals, Tailwind classes,
-		plain lists of numbers and user-defined formats, and it can also show colors
-		reported by language servers. Highlighting is asynchronous and only
-		processes the visible lines.
+		It recognizes <code>#rrggbb</code> hex colors, CSS functions,
+		<code>0x</code> hex literals, Tailwind classes, plain lists of numbers and
+		user-defined formats, and it can also show colors reported by language
+		servers. Highlighting is asynchronous and only processes the visible lines.
 	</p>
 	<p>
-		The picker and a color parsing library are downloaded automatically from the
-		picker's releases, with prebuilt binaries for Linux, macOS and Windows.
+		The picker and a color-parsing library are downloaded automatically from the
+		picker's GitHub releases, with prebuilt binaries for Linux, macOS and
+		Windows.
 	</p>
 	<p>
 		The source is on
