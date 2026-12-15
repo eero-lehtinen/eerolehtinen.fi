@@ -18,6 +18,7 @@ export interface Project {
 	summary: string
 	href: string
 	stars?: string
+	builtWithAi?: boolean
 }
 
 export const projects = {
@@ -28,6 +29,7 @@ export const projects = {
 		summary:
 			"A local-first strength training logger for web and Android, built in a few nights with AI coding agents and spec-driven development. Written in TypeScript with React and SQLite.",
 		href: resolve("/workout-logger"),
+		builtWithAi: true,
 	},
 	obsidianTasksCalendar: {
 		name: "Obsidian Tasks Calendar",
@@ -36,6 +38,7 @@ export const projects = {
 		summary:
 			"An Obsidian plugin that shows Markdown tasks in month, week and day calendar views, where you can complete and edit them, or drag them to reschedule. Built with AI coding agents in TypeScript with React.",
 		href: resolve("/obsidian-tasks-calendar"),
+		builtWithAi: true,
 	},
 	eerolang: {
 		name: "Eerolang",

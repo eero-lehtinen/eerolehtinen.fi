@@ -3,6 +3,7 @@
 	import type { Snippet } from "svelte"
 	import { onMount } from "svelte"
 	import { resolve } from "$app/paths"
+	import AiBadge from "./AiBadge.svelte"
 	import type { Project } from "./projects.ts"
 	import "photoswipe/style.css"
 
@@ -55,7 +56,12 @@
 		/>
 		<div>
 			<h1 class="text-4xl font-semibold">{project.name}</h1>
-			<p class="text-gray-600 tabular-nums">{project.startYear}</p>
+			<div class="mt-0.5 flex items-center gap-2.5">
+				<p class="text-gray-600 tabular-nums">{project.startYear}</p>
+				{#if project.builtWithAi}
+					<AiBadge />
+				{/if}
+			</div>
 		</div>
 	</header>
 	<p class="text-lg">{project.summary}</p>

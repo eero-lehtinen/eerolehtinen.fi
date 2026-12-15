@@ -1,4 +1,5 @@
 <script lang="ts">
+	import AiBadge from "#lib/AiBadge.svelte"
 	import { type Project, projects } from "#lib/projects.ts"
 
 	const projectList: Project[] = Object.values(projects)
@@ -22,6 +23,9 @@
 				<span class="flex flex-col gap-1">
 					<span class="flex flex-wrap items-center gap-x-2.5 gap-y-0.5">
 						<h3 class="text-2xl font-semibold">{project.name}</h3>
+						{#if project.builtWithAi}
+							<AiBadge />
+						{/if}
 						{#if project.stars}
 							<span
 								class="inline-flex items-center gap-1 text-sm text-gray-600 tabular-nums"
