@@ -28,10 +28,10 @@
 						{/if}
 						{#if project.stars}
 							<span
-								class="inline-flex items-center gap-1 text-sm leading-none text-gray-600 tabular-nums"
+								class="inline-flex items-center gap-1 text-xs leading-none font-medium text-gray-600 tabular-nums"
 							>
 								<svg
-									class="size-4 shrink-0 fill-current"
+									class="size-3.5 shrink-0 fill-current"
 									viewBox="0 0 16 16"
 									aria-hidden="true"
 								>
