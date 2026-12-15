@@ -15,11 +15,11 @@
 		and plots them on the same chart as lifts.
 	</p>
 	<p>
-		Before writing any code, the agents wrote specs from my requirements: the
-		features, architecture, sync protocol and implementation plan. I reviewed
-		them, and the agents then implemented the plan in phases. I tested each
-		phase by using the app, and the code was also checked with automated tests
-		and AI code review workflows.
+		Before writing any code, I worked with an agent to produce a spec and a
+		phased implementation plan from my requirements, covering the features,
+		architecture and sync protocol. We implemented the phases one by one, and I
+		inspected and tested the app after each phase. The code was also checked
+		with automated tests and AI code review workflows.
 	</p>
 	<p>
 		While using the app at the gym, I noticed things to improve. I started
