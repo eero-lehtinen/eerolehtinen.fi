@@ -31,7 +31,7 @@
 <main class="mx-auto flex max-w-[760px] flex-col gap-6 p-4">
 	<a
 		href={resolve("/")}
-		class="group flex items-center gap-2 self-start text-lg font-medium text-gray-600 hover:text-gray-900"
+		class="group flex items-center gap-2 self-start text-lg font-medium text-gray-600 transition-transform duration-75 hover:text-gray-900 active:text-gray-950 motion-safe:active:scale-[0.97] motion-reduce:transition-none"
 	>
 		<svg
 			class="size-5 transition-transform group-hover:-translate-x-0.5 motion-reduce:transition-none"

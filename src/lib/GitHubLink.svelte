@@ -13,7 +13,7 @@
 <div class="flex flex-col items-start gap-2">
 	<a
 		href={`https://github.com/${repo}`}
-		class="inline-flex items-center gap-2.5 rounded-lg border border-gray-400 px-3.5 py-2 font-medium text-gray-900 hover:bg-gray-300"
+		class="inline-flex items-center gap-2.5 rounded-lg border border-gray-400 px-3.5 py-2 font-medium text-gray-900 transition-transform duration-75 hover:bg-gray-300 active:bg-gray-400/40 motion-safe:active:scale-[0.97] motion-reduce:transition-none"
 	>
 		<enhanced:img
 			class="size-5 shrink-0"

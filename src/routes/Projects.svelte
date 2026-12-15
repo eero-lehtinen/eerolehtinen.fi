@@ -13,7 +13,7 @@
 		{#each projectList as project (project.name)}
 			<a
 				href={project.href}
-				class="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 rounded-lg p-4 hover:bg-gray-300 sm:grid-cols-[3.5rem_1fr_auto]"
+				class="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 rounded-lg p-4 transition-transform duration-75 hover:bg-gray-300 active:bg-gray-400/40 motion-safe:active:scale-[0.99] motion-reduce:transition-none sm:grid-cols-[3.5rem_1fr_auto]"
 			>
 				<span
 					class="col-span-2 text-gray-600 tabular-nums sm:col-span-1 sm:pt-1 sm:text-lg"
