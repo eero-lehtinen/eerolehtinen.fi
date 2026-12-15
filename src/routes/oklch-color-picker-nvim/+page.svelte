@@ -32,8 +32,8 @@
 	<p>
 		The source is on
 		<a href="https://github.com/eero-lehtinen/oklch-color-picker.nvim">
-			GitHub
-		</a
-		>.
+			GitHub</a
+		>, where it has over 130 stars. Based on release downloads, it has hundreds
+		of users and over 20,000 binary downloads in total.
 	</p>
 </ProjectPage>

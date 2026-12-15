@@ -27,6 +27,10 @@
 		tests, type checking and linting.
 	</p>
 	<p>
+		Even without any promotion, the plugin has picked up dozens of users.
+		According to GitHub Insights, many of them find it through AI chatbots.
+	</p>
+	<p>
 		It can be installed with BRAT or from a GitHub release. Instructions and the
 		source are on
 		<a href="https://github.com/eero-lehtinen/obsidian-tasks-calendar">

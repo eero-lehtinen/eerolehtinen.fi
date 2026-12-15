@@ -35,6 +35,7 @@
 		>, the crate is on
 		<a href="https://crates.io/crates/oklch-color-picker">crates.io</a>, and the
 		source is on
-		<a href="https://github.com/eero-lehtinen/oklch-color-picker">GitHub</a>.
+		<a href="https://github.com/eero-lehtinen/oklch-color-picker">GitHub</a>,
+		where it has over 50 stars.
 	</p>
 </ProjectPage>
