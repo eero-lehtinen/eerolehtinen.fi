@@ -17,6 +17,7 @@ export interface Project {
 	thumb: Picture
 	summary: string
 	href: string
+	stars?: string
 }
 
 export const projects = {
@@ -51,6 +52,7 @@ export const projects = {
 		summary:
 			"A Neovim plugin that highlights the colors in a buffer and opens the one under the cursor in its own graphical picker. Written in Lua, with color parsing in Rust.",
 		href: resolve("/oklch-color-picker-nvim"),
+		stars: "130+",
 	},
 	oklchColorPicker: {
 		name: "OKLCH Color Picker",
@@ -59,6 +61,7 @@ export const projects = {
 		summary:
 			"The picker application for the Neovim plugin, which also works standalone and in the browser. Built in Rust with egui to edit colors in the perceptual OKLCH color space.",
 		href: resolve("/oklch-color-picker"),
+		stars: "50+",
 	},
 	matopeli: {
 		name: "Matopeli",

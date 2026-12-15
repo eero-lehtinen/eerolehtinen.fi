@@ -1,8 +1,10 @@
 <script lang="ts">
+	import GitHubLink from "#lib/GitHubLink.svelte"
 	import screens from "#lib/images/workout-logger.webp?w=992;512&enhanced"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 	import Screenshot from "#lib/Screenshot.svelte"
+	import TryLink from "#lib/TryLink.svelte"
 </script>
 
 <ProjectPage project={projects.workoutLogger}>
@@ -41,10 +43,11 @@
 		changes don't need server migrations. The server database is backed up to
 		Cloudflare R2 with Litestream.
 	</p>
-	<p>
-		Try it out at
-		<a href="https://lift.eerolehtinen.fi/">lift.eerolehtinen.fi</a>. The source
-		is on
-		<a href="https://github.com/eero-lehtinen/workout-logger">GitHub</a>.
-	</p>
+	<div class="flex flex-wrap items-center gap-3">
+		<TryLink
+			href="https://lift.eerolehtinen.fi/"
+			label="Try lift.eerolehtinen.fi"
+		/>
+		<GitHubLink repo="eero-lehtinen/workout-logger" />
+	</div>
 </ProjectPage>

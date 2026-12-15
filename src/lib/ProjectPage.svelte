@@ -61,7 +61,7 @@
 	<p class="text-lg">{project.summary}</p>
 	<div
 		bind:this={content}
-		class="flex flex-col gap-4 text-gray-800 [&_a]:text-blue-700 [&_a:hover]:underline [&_code]:rounded [&_code]:bg-gray-300 [&_code]:px-1 [&_code]:py-0.5 [&_code]:text-[0.9em]"
+		class="flex flex-col gap-4 text-gray-800 [&_code]:rounded [&_code]:bg-gray-300 [&_code]:px-1 [&_code]:py-0.5 [&_code]:text-[0.9em] [&_p_a]:text-blue-700 [&_p_a:hover]:underline"
 	>
 		{@render children()}
 	</div>

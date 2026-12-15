@@ -1,4 +1,5 @@
 <script lang="ts">
+	import GitHubLink from "#lib/GitHubLink.svelte"
 	import screenshot from "#lib/images/lentokonepeli-x.jpg?w=1920;1024;512&enhanced"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
@@ -22,12 +23,10 @@
 		delay. The server detects hits and broadcasts the plane states to everyone,
 		with jitter buffers to smooth out uneven packet timing.
 	</p>
-	<p>
-		The game runs on Windows. Builds are on the
+	<GitHubLink repo="eero-lehtinen/lentokonepeli-x">
+		Windows builds are on the
 		<a href="https://github.com/eero-lehtinen/lentokonepeli-x/releases/latest">
-			releases page
-		</a>
-		and the source is on
-		<a href="https://github.com/eero-lehtinen/lentokonepeli-x">GitHub</a>.
-	</p>
+			releases page</a
+		>.
+	</GitHubLink>
 </ProjectPage>

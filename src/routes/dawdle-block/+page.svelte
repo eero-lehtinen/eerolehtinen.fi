@@ -1,4 +1,5 @@
 <script lang="ts">
+	import GitHubLink from "#lib/GitHubLink.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 </script>
@@ -16,12 +17,11 @@
 		removed the background pages it depended on, and the published jQuery
 		version was eventually removed from Chrome for the same reason.
 	</p>
-	<p>
+	<GitHubLink repo="eero-lehtinen/dawdle-block">
 		The
 		<a href="https://addons.mozilla.org/en-US/firefox/addon/dawdle_block/">
 			Firefox add-on
 		</a>
-		is still available, and the source is on
-		<a href="https://github.com/eero-lehtinen/dawdle-block">GitHub</a>.
-	</p>
+		is still available.
+	</GitHubLink>
 </ProjectPage>

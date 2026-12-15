@@ -1,4 +1,5 @@
 <script lang="ts">
+	import GitHubLink from "#lib/GitHubLink.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 
@@ -59,8 +60,5 @@
 		interpreter can be embedded in a Rust program as a library. There is also a
 		tree-sitter grammar for syntax highlighting in Neovim.
 	</p>
-	<p>
-		The source is on
-		<a href="https://github.com/eero-lehtinen/eerolang">GitHub</a>.
-	</p>
+	<GitHubLink repo="eero-lehtinen/eerolang" />
 </ProjectPage>

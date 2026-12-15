@@ -1,4 +1,5 @@
 <script lang="ts">
+	import GitHubLink from "#lib/GitHubLink.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 	import Player from "./Player.svelte"
@@ -22,12 +23,10 @@
 		I wrote this at 16, so the code is full of circular dependencies and
 		unnecessary if-statement chains.
 	</p>
-	<p>
+	<GitHubLink repo="eero-lehtinen/swag-man">
 		The JAR file is on the
 		<a href="https://github.com/eero-lehtinen/swag-man/releases/tag/v1.0">
-			releases page
-		</a>
-		and the source is on
-		<a href="https://github.com/eero-lehtinen/swag-man">GitHub</a>.
-	</p>
+			releases page</a
+		>.
+	</GitHubLink>
 </ProjectPage>
