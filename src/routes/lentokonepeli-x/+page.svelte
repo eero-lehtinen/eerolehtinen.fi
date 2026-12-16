@@ -1,6 +1,7 @@
 <script lang="ts">
 	import GitHubLink from "#lib/GitHubLink.svelte"
 	import screenshot from "#lib/images/lentokonepeli-x.jpg?w=1920;1024;512&enhanced"
+	import ProjectLinks from "#lib/ProjectLinks.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 	import Screenshot from "#lib/Screenshot.svelte"
@@ -23,10 +24,15 @@
 		delay. The server detects hits and broadcasts the plane states to everyone,
 		with jitter buffers to smooth out uneven packet timing.
 	</p>
-	<GitHubLink repo="eero-lehtinen/lentokonepeli-x">
-		Windows builds are on the
-		<a href="https://github.com/eero-lehtinen/lentokonepeli-x/releases/latest">
-			releases page</a
-		>.
-	</GitHubLink>
+	<ProjectLinks>
+		<GitHubLink repo="eero-lehtinen/lentokonepeli-x" />
+		{#snippet note()}
+			Windows builds are on the
+			<a
+				href="https://github.com/eero-lehtinen/lentokonepeli-x/releases/latest"
+			>
+				releases page</a
+			>.
+		{/snippet}
+	</ProjectLinks>
 </ProjectPage>

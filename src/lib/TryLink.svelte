@@ -9,7 +9,7 @@
 
 <a
 	{href}
-	class="inline-flex items-center gap-2 self-start rounded-lg border border-gray-900 bg-gray-900 px-3.5 py-2 font-medium text-white transition-transform duration-75 hover:border-gray-700 hover:bg-gray-700 active:border-gray-800 active:bg-gray-800 motion-safe:active:scale-[0.97] motion-reduce:transition-none"
+	class="inline-flex items-center gap-2 self-start rounded-lg border border-gray-900 bg-gray-900 px-3.5 py-2 font-medium text-white pressable hover:border-gray-700 hover:bg-gray-700 active:border-gray-800 active:bg-gray-800"
 >
 	<span>{label}</span>
 	<svg

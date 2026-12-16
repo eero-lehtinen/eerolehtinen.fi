@@ -1,6 +1,7 @@
 <script lang="ts">
 	import GitHubLink from "#lib/GitHubLink.svelte"
 	import monthView from "#lib/images/obsidian-tasks-calendar.png?w=1576;1024;512&enhanced"
+	import ProjectLinks from "#lib/ProjectLinks.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 	import Screenshot from "#lib/Screenshot.svelte"
@@ -31,10 +32,15 @@
 		Even without any promotion, the plugin has picked up dozens of users.
 		According to GitHub Insights, many of them find it through AI chatbots.
 	</p>
-	<GitHubLink repo="eero-lehtinen/obsidian-tasks-calendar">
-		Install with BRAT or from a
-		<a href="https://github.com/eero-lehtinen/obsidian-tasks-calendar/releases">
-			GitHub release</a
-		>.
-	</GitHubLink>
+	<ProjectLinks>
+		<GitHubLink repo="eero-lehtinen/obsidian-tasks-calendar" />
+		{#snippet note()}
+			Install with BRAT or from a
+			<a
+				href="https://github.com/eero-lehtinen/obsidian-tasks-calendar/releases"
+			>
+				GitHub release</a
+			>.
+		{/snippet}
+	</ProjectLinks>
 </ProjectPage>

@@ -18,7 +18,7 @@
 		{:else}
 			<button
 				type="button"
-				class="cursor-pointer rounded-lg border-2 border-white px-6 py-3 text-xl font-semibold text-white transition-transform duration-75 hover:bg-white hover:text-black active:border-gray-200 active:bg-gray-200 active:text-black motion-safe:active:scale-[0.97] motion-reduce:transition-none"
+				class="cursor-pointer rounded-lg border-2 border-white px-6 py-3 text-xl font-semibold text-white pressable hover:bg-white hover:text-black active:border-gray-200 active:bg-gray-200 active:text-black"
 				onclick={() => {
 					started = true
 				}}
@@ -31,7 +31,7 @@
 	     sound; the game has no pause of its own. -->
 	<button
 		type="button"
-		class="cursor-pointer rounded-lg border-2 border-gray-400 px-3 py-1 font-medium text-gray-800 transition-transform duration-75 hover:bg-gray-300 active:bg-gray-400/40 disabled:invisible motion-safe:active:scale-[0.97] motion-reduce:transition-none"
+		class="cursor-pointer rounded-lg border-2 border-gray-400 px-3 py-1 font-medium text-gray-800 hover-surface pressable disabled:invisible"
 		disabled={!started}
 		onclick={() => {
 			started = false

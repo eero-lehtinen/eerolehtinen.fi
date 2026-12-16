@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@utility pressable {
+	@apply transition-transform duration-75 motion-safe:active:scale-[var(--press-scale,0.97)] motion-reduce:transition-none;
+}
+
+@utility hover-surface {
+	@apply hover:bg-gray-300 active:bg-gray-400/40;
+}
+
 html,
 body {
 	@apply h-full bg-gray-200;

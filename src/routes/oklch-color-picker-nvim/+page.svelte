@@ -1,6 +1,7 @@
 <script lang="ts">
 	import GitHubLink from "#lib/GitHubLink.svelte"
 	import screenshot from "#lib/images/oklch-color-picker-nvim.png?w=2088;1024;512&enhanced"
+	import ProjectLinks from "#lib/ProjectLinks.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 	import Screenshot from "#lib/Screenshot.svelte"
@@ -30,11 +31,14 @@
 		picker's GitHub releases, with prebuilt binaries for Linux, macOS and
 		Windows.
 	</p>
-	<GitHubLink
-		repo="eero-lehtinen/oklch-color-picker.nvim"
-		stars={projects.oklchColorPickerNvim.stars}
-	>
-		Based on release downloads, the plugin has hundreds of users and over 20,000
-		binary downloads in total.
-	</GitHubLink>
+	<ProjectLinks>
+		<GitHubLink
+			repo="eero-lehtinen/oklch-color-picker.nvim"
+			stars={projects.oklchColorPickerNvim.stars}
+		/>
+		{#snippet note()}
+			Based on release downloads, the plugin has hundreds of users and over
+			20,000 binary downloads in total.
+		{/snippet}
+	</ProjectLinks>
 </ProjectPage>

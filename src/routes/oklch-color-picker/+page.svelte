@@ -1,6 +1,7 @@
 <script lang="ts">
 	import GitHubLink from "#lib/GitHubLink.svelte"
 	import screenshot from "#lib/images/oklch-color-picker.png?w=1067;512&enhanced"
+	import ProjectLinks from "#lib/ProjectLinks.svelte"
 	import ProjectPage from "#lib/ProjectPage.svelte"
 	import { projects } from "#lib/projects.ts"
 	import Screenshot from "#lib/Screenshot.svelte"
@@ -30,23 +31,21 @@
 	<p>
 		It also runs in the browser, compiled to WebAssembly from the same code.
 	</p>
-	<div class="flex flex-col items-start gap-2">
-		<div class="flex flex-wrap items-center gap-3">
-			<TryLink
-				href="https://oklch.eerolehtinen.fi/"
-				label="Try oklch.eerolehtinen.fi"
-			/>
-			<GitHubLink
-				repo="eero-lehtinen/oklch-color-picker"
-				stars={projects.oklchColorPicker.stars}
-			/>
-		</div>
-		<p class="text-sm text-gray-600">
+	<ProjectLinks>
+		<TryLink
+			href="https://oklch.eerolehtinen.fi/"
+			label="Try oklch.eerolehtinen.fi"
+		/>
+		<GitHubLink
+			repo="eero-lehtinen/oklch-color-picker"
+			stars={projects.oklchColorPicker.stars}
+		/>
+		{#snippet note()}
 			Prebuilt binaries are on the
 			<a href="https://github.com/eero-lehtinen/oklch-color-picker/releases">
 				releases page</a
 			>, and the crate is on
 			<a href="https://crates.io/crates/oklch-color-picker">crates.io</a>.
-		</p>
-	</div>
+		{/snippet}
+	</ProjectLinks>
 </ProjectPage>
