@@ -14,10 +14,10 @@
 		the week.
 	</p>
 	<p>
-		At its peak, the extension had around 200 active users on Chrome. The
-		rewrite was finished but never released, because Chrome's Manifest V3
-		removed the background pages it depended on, and the published jQuery
-		version was eventually removed from Chrome for the same reason.
+		At its peak, the extension had around 200 active users on Chrome. I finished
+		the rewrite, but never released it because Chrome's Manifest V3 didn't have
+		the APIs it needed at the time. Chrome later removed Manifest V2 extensions,
+		taking the published jQuery version off the Chrome Web Store.
 	</p>
 	<ProjectLinks>
 		<TryLink
