@@ -5,16 +5,22 @@
 </script>
 
 <section class="mt-12 flex flex-col gap-6 px-4 sm:flex-row sm:items-center">
-	<enhanced:img
-		class="size-40 rounded-3xl"
-		src="#lib/images/portrait.jpg?w=480;320;160"
-		sizes="160px"
-		alt="Eero Lehtinen"
-	/>
+	<div class="shrink-0">
+		<enhanced:img
+			class="size-40 rounded-3xl"
+			src="#lib/images/portrait.jpg?w=480;320;160"
+			sizes="160px"
+			alt="Eero Lehtinen"
+		/>
+	</div>
 	<div class="flex flex-col items-start">
 		<h1 class="text-5xl font-bold sm:text-6xl">Eero Lehtinen</h1>
 		<p class="mt-1 mb-2 text-xl font-medium text-gray-600">
 			Software Developer
+		</p>
+		<p class="mb-2 text-gray-800">
+			I enjoy systems programming and performance work, and make heavy use of AI
+			workflows like parallel coding agents and automated code review.
 		</p>
 		<a class={linkClass} href="mailto:eero@eerolehtinen.fi">
 			<enhanced:img class="size-6" src="#lib/images/mail.png" alt="" />
