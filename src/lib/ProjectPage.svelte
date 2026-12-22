@@ -4,6 +4,8 @@
 	import { onMount } from "svelte"
 	import { resolve } from "$app/paths"
 	import AiBadge from "./AiBadge.svelte"
+	import PageHead from "./PageHead.svelte"
+	import { portraitPreview } from "./previewImages.ts"
 	import type { Project } from "./projects.ts"
 	import "photoswipe/style.css"
 
@@ -23,10 +25,12 @@
 	})
 </script>
 
-<svelte:head>
-	<title>{project.name} - Eero Lehtinen</title>
-	<meta name="description" content={project.summary} />
-</svelte:head>
+<PageHead
+	title="{project.name} - Eero Lehtinen"
+	description={project.summary}
+	path={project.href}
+	image={project.preview ?? portraitPreview}
+/>
 
 <main class="flex flex-col gap-6 p-4">
 	<a

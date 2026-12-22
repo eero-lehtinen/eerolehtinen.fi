@@ -6,3 +6,8 @@ declare module "*&enhanced" {
 	const value: Picture
 	export default value
 }
+
+declare module "*&as=img" {
+	const value: { src: string; w: number; h: number }
+	export default value
+}

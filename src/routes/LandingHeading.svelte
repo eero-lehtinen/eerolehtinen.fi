@@ -17,24 +17,16 @@
 			Software Developer
 		</p>
 		<a class={linkClass} href="mailto:eero@eerolehtinen.fi">
-			<enhanced:img class="size-6" src="#lib/images/mail.png" alt="Email" />
+			<enhanced:img class="size-6" src="#lib/images/mail.png" alt="" />
 			eero@eerolehtinen.fi
 		</a>
 		<div class="flex gap-7">
 			<a class={linkClass} href="https://github.com/eero-lehtinen">
-				<enhanced:img
-					class="size-6"
-					src="#lib/images/github.png"
-					alt="GitHub"
-				/>
+				<enhanced:img class="size-6" src="#lib/images/github.png" alt="" />
 				<span>GitHub</span>
 			</a>
 			<a class={linkClass} href="https://www.linkedin.com/in/eero-lehtinen/">
-				<enhanced:img
-					class="size-6"
-					src="#lib/images/linkedin.png"
-					alt="LinkedIn"
-				/>
+				<enhanced:img class="size-6" src="#lib/images/linkedin.png" alt="" />
 				<span>LinkedIn</span>
 			</a>
 		</div>
