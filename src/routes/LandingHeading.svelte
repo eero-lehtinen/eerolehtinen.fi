@@ -18,9 +18,10 @@
 		<p class="mt-1 mb-2 text-xl font-medium text-gray-600">
 			Software Developer
 		</p>
-		<p class="mb-2 text-gray-800">
+		<p class="mb-2 text-pretty text-gray-800">
 			I enjoy systems programming and performance work, and make heavy use of AI
-			workflows like parallel coding agents and automated code review.
+			workflows like running coding agents in parallel and automating code
+			review.
 		</p>
 		<a class={linkClass} href="mailto:eero@eerolehtinen.fi">
 			<enhanced:img class="size-6" src="#lib/images/mail.png" alt="" />

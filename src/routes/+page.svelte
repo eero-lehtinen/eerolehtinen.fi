@@ -8,7 +8,7 @@
 
 <PageHead
 	title="Eero Lehtinen"
-	description="Software developer who enjoys systems programming and performance work. Heavy user of AI workflows like parallel coding agents and automated code review."
+	description="Software developer who enjoys systems programming and performance work. Heavy user of AI workflows like running agents in parallel and automating code review."
 	path={resolve("/")}
 	image={portraitPreview}
 />
