@@ -5,23 +5,26 @@
 </script>
 
 <section class="mt-12 flex flex-col px-4">
-	<div class="flex items-center gap-4 sm:gap-6">
+	<div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-6">
 		<div class="shrink-0">
 			<enhanced:img
-				class="size-20 rounded-2xl sm:size-28 sm:rounded-3xl"
-				src="#lib/images/portrait.jpg?w=336;224;112"
-				sizes="(min-width: 640px) 112px, 80px"
+				class="size-32 rounded-3xl sm:size-36"
+				src="#lib/images/portrait.jpg?w=432;288;144"
+				sizes="(min-width: 640px) 144px, 128px"
 				alt="Eero Lehtinen"
 			/>
 		</div>
 		<div>
-			<h1 class="text-3xl font-bold sm:text-6xl">Eero Lehtinen</h1>
-			<p class="text-lg font-medium text-gray-600 sm:mt-1 sm:text-xl">
+			<!-- 12vw keeps the name on one line down to 320px wide screens. -->
+			<h1 class="text-[min(3rem,12vw)] leading-none font-bold sm:text-6xl">
+				Eero Lehtinen
+			</h1>
+			<p class="mt-1 text-xl font-medium text-gray-600 sm:text-2xl">
 				Software Developer
 			</p>
 		</div>
 	</div>
-	<p class="mt-5 mb-2 text-pretty text-gray-800 sm:text-lg">
+	<p class="mt-3 mb-2 text-pretty text-gray-800 sm:mt-5 sm:text-lg">
 		I enjoy systems programming and performance work, and make heavy use of AI
 		workflows like running coding agents in parallel and automating code review.
 	</p>
