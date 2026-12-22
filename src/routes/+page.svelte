@@ -8,7 +8,7 @@
 
 <PageHead
 	title="Eero Lehtinen"
-	description="Eero Lehtinen is a software developer who builds apps, games, editor plugins and developer tools, including a color picker for Neovim and a programming language written in Rust."
+	description="Software developer who enjoys systems programming and performance work. Heavy user of AI workflows like parallel coding agents and automated code review."
 	path={resolve("/")}
 	image={portraitPreview}
 />
