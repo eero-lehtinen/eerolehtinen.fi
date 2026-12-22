@@ -5,10 +5,10 @@
 }
 
 @utility hover-surface {
-	@apply hover:bg-gray-300 active:bg-gray-400/40;
+	@apply hover:bg-stone-200 active:bg-stone-300;
 }
 
 html,
 body {
-	@apply h-full bg-gray-200;
+	@apply h-full bg-stone-100;
 }

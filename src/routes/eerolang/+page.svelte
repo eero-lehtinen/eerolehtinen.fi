@@ -51,7 +51,7 @@
 		need no newlines or semicolons between them.
 	</p>
 	<pre
-		class="overflow-x-auto rounded-lg bg-gray-800 p-4 text-sm text-gray-100"
+		class="overflow-x-auto rounded-lg bg-stone-800 p-4 text-sm text-stone-100"
 	>{@html sample}</pre>
 	<p>
 		Values are heap allocated and garbage collected, except small integers,

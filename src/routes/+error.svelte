@@ -13,7 +13,7 @@
 
 <main class="mt-12 flex flex-col items-start gap-4 px-4">
 	<div>
-		<p class="text-xl font-medium text-gray-600 tabular-nums">{page.status}</p>
+		<p class="text-xl font-medium text-stone-600 tabular-nums">{page.status}</p>
 		<h1 class="text-4xl font-semibold">{message}</h1>
 	</div>
 	<a href={resolve("/")} class="text-lg text-blue-700 hover:underline">

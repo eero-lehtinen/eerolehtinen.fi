@@ -19,12 +19,12 @@
 			<h1 class="text-[min(3rem,12vw)] leading-none font-bold sm:text-6xl">
 				Eero Lehtinen
 			</h1>
-			<p class="mt-1 text-xl font-medium text-gray-600 sm:text-2xl">
+			<p class="mt-1 text-xl font-medium text-stone-600 sm:text-2xl">
 				Software Developer
 			</p>
 		</div>
 	</div>
-	<p class="mt-3 mb-2 text-pretty text-gray-800 sm:mt-5 sm:text-lg">
+	<p class="mt-3 mb-2 text-pretty text-stone-800 sm:mt-5 sm:text-lg">
 		I enjoy systems programming and performance work, and make heavy use of AI
 		workflows like running coding agents in parallel and automating code review.
 	</p>

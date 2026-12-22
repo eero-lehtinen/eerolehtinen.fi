@@ -14,7 +14,7 @@
 		{@render children()}
 	</div>
 	{#if note}
-		<p class="text-sm text-gray-600">
+		<p class="text-sm text-stone-600">
 			{@render note()}
 		</p>
 	{/if}

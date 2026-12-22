@@ -35,7 +35,7 @@
 <main class="flex flex-col gap-6 p-4">
 	<a
 		href={resolve("/")}
-		class="group flex items-center gap-2 self-start text-lg font-medium text-gray-600 pressable hover:text-gray-900 active:text-gray-950"
+		class="group flex items-center gap-2 self-start text-lg font-medium text-stone-600 pressable hover:text-stone-900 active:text-stone-950"
 	>
 		<svg
 			class="size-5 transition-transform group-hover:-translate-x-0.5 motion-reduce:transition-none"
@@ -61,7 +61,7 @@
 		<div>
 			<h1 class="text-4xl font-semibold">{project.name}</h1>
 			<div class="mt-0.5 flex items-center gap-2.5">
-				<p class="text-gray-600 tabular-nums">{project.startYear}</p>
+				<p class="text-stone-600 tabular-nums">{project.startYear}</p>
 				{#if project.builtWithAi}
 					<AiBadge />
 				{/if}
@@ -71,7 +71,7 @@
 	<p class="text-lg">{project.summary}</p>
 	<div
 		bind:this={content}
-		class="flex flex-col gap-4 text-gray-800 [&_code]:rounded [&_code]:bg-gray-300 [&_code]:px-1 [&_code]:py-0.5 [&_code]:text-[0.9em] [&_p_a]:text-blue-700 [&_p_a:hover]:underline"
+		class="flex flex-col gap-4 text-stone-800 [&_code]:rounded [&_code]:bg-stone-200 [&_code]:px-1 [&_code]:py-0.5 [&_code]:text-[0.9em] [&_p_a]:text-blue-700 [&_p_a:hover]:underline"
 	>
 		{@render children()}
 	</div>

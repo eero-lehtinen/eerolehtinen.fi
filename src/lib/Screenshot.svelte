@@ -24,7 +24,7 @@
 	data-pswp-height={src.img.h}
 	data-pswp-srcset={src.sources.webp}
 	class={[
-		"block cursor-zoom-in overflow-hidden rounded-lg border border-gray-400",
+		"block cursor-zoom-in overflow-hidden rounded-lg border border-stone-400",
 		className,
 	]}
 >
